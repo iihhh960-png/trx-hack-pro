@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRX HASH PRO HACK</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #000; }
+        iframe { width: 100%; height: 100vh; border: none; }
+    </style>
+</head>
+<body>
+    <iframe src="https://777bigwingame.vip/#/home"></iframe>
+
+    <script>
+    (function() {
+        // ၁။ CSS Style (Login UI အသစ်နှင့် Predict Panel Design)
+        const style = document.createElement('style');
+        style.innerHTML = `
+            .z-overlay { position:fixed; inset:0; background:#000; z-index:30000; display:flex; align-items:center; justify-content:center; font-family: sans-serif; }
+            .z-login-card { width:300px; text-align:center; padding:20px; }
+            .z-icon-box { margin-bottom:20px; filter: drop-shadow(0 0 15px #00f2ea); }
+            .z-icon-box svg { width:80px; height:80px; fill: none; stroke: #00f2ea; stroke-width: 1.5; }
+            .z-login-card h2 { color:#fff; letter-spacing:3px; margin-bottom:30px; font-weight:bold; }
+            .z-input-box { background: rgba(255,255,255,0.05); border: 1px solid #333; border-radius:10px; padding:12px; margin-bottom:20px; display:flex; align-items:center; }
+            .z-in { background:transparent; border:none; color:#fff; width:100%; outline:none; font-size:14px; text-align:center; }
+            .z-btn-login { width:100%; background:linear-gradient(90deg, #00c6ff, #0072ff); color:#fff; border:none; padding:14px; border-radius:25px; font-weight:bold; cursor:pointer; box-shadow: 0 0 20px rgba(0,114,255,0.5); }
+            .z-tg-link { display:block; margin-top:25px; color:#00f2ea; text-decoration:none; font-size:14px; cursor:pointer; font-weight: bold; }
+
+            .z-panel { position:fixed; inset:0; background:#0a0a0f; z-index:20000; display:none; flex-direction:column; align-items:center; color:#fff; padding:15px; font-family: sans-serif; }
+            .z-card { width:100%; max-width:400px; background:#16161e; border-radius:20px; padding:20px; border:1px solid #222; margin-top:10px; text-align:center; }
+            .z-res { font-size:45px; font-weight:900; color:#00f2ea; text-shadow:0 0 20px rgba(0,242,234,0.5); margin:15px 0; }
+            .mode-container { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-top:20px; width:100%; }
+            .m-btn { background:#111; padding:10px; border-radius:10px; font-size:10px; text-align:center; color:#555; border:1px solid #222; cursor:pointer; }
+            .m-btn.active { background:rgba(138,43,226,0.2); color:#fff; border:1px solid #8a2be2; box-shadow: 0 0 10px rgba(138,43,226,0.5); }
+            .z-table { width:100%; max-width:400px; margin-top:20px; border-collapse:collapse; font-size:12px; }
+            .z-table td { padding:12px 5px; text-align:center; border-bottom:1px solid #1a1a1e; }
+            .badge { padding:4px 10px; border-radius:4px; font-weight:bold; font-size:10px; }
+            .big { background:rgba(255,204,0,0.1); color:#ffcc00; border:1px solid #ffcc00; }
+            .small { background:rgba(0,217,255,0.1); color:#00d9ff; border:1px solid #00d9ff; }
+            .z-float { position:fixed; bottom:30px; right:25px; width:60px; height:60px; background:#00f2ea; border-radius:50%; display:none; align-items:center; justify-content:center; z-index:9999; cursor:pointer; box-shadow:0 0 15px #00f2ea; }
+            .z-back { position:fixed; bottom:30px; left:25px; width:55px; height:55px; background:#ff0050; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; z-index:20001; }
+        `;
+        document.head.appendChild(style);
+
+        // ၂။ UI Elements
+        const overlay = document.createElement('div');
+        overlay.className = "z-overlay";
+        overlay.innerHTML = `
+            <div class="z-login-card">
+                <div class="z-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.04-2.44 2.5 2.5 0 0 1-2-2.44 2.5 2.5 0 0 1-2-2.44 2.5 2.5 0 0 1 0-4.88 2.5 2.5 0 0 1 2-2.44 2.5 2.5 0 0 1 2-2.44 2.5 2.5 0 0 1 2.04-2.44A2.5 2.5 0 0 1 9.5 2zM14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.04-2.44 2.5 2.5 0 0 0 2-2.44 2.5 2.5 0 0 0 2-2.44 2.5 2.5 0 0 0 0-4.88 2.5 2.5 0 0 0-2-2.44 2.5 2.5 0 0 0-2-2.44 2.5 2.5 0 0 0-2.04-2.44A2.5 2.5 0 0 0 14.5 2z"></path></svg>
+                </div>
+                <h2>LOGIN</h2>
+                <div class="z-input-box"><input type="password" id="zp" class="z-in" placeholder="Password"></div>
+                <button class="z-btn-login" id="zl">LOGIN</button>
+                <div class="z-tg-link" id="ztg">PASSWORD တောင်းရန်</div>
+            </div>
+        `;
+        document.body.appendChild(overlay);
+
+        const floatBtn = document.createElement('div');
+        floatBtn.className = "z-float";
+        floatBtn.innerHTML = `<svg viewBox="0 0 24 24" width="30" stroke="#000" stroke-width="2.5" fill="none"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>`;
+        document.body.appendChild(floatBtn);
+
+        const panel = document.createElement('div');
+        panel.className = "z-panel";
+        panel.innerHTML = `
+            <div style="width:100%; display:flex; justify-content:space-between; margin-bottom:15px;">
+                <div style="font-weight:bold; font-size:18px;"><span style="color:#00f2ea">TRX</span> HASH PRO</div>
+                <div style="font-size:10px; border:1px solid #00f2ea; padding:3px 8px; border-radius:15px; color:#00f2ea;">V5.5 AUTO</div>
+            </div>
+            <div class="z-card">
+                <div style="display:flex; justify-content:space-between; color:#888; font-size:12px;"><span>PERIOD</span><span id="pNum" style="color:#fff;">...</span></div>
+                <div style="display:flex; justify-content:space-between; color:#888; font-size:12px; margin-top:8px;"><span>TIME LEFT</span><span id="pTime" style="color:#00f2ea;">00:00</span></div>
+                <div style="font-size:11px; color:#666; margin-top:15px;">AI PREDICT</div>
+                <div class="z-res" id="pVal">WAITING</div>
+                <div class="mode-container">
+                    <div class="m-btn" id="m-alpha">ALPHA</div>
+                    <div class="m-btn active" id="m-beta">BETA</div>
+                    <div class="m-btn" id="m-gamma">GAMMA</div>
+                </div>
+            </div>
+            <table class="z-table">
+                <thead><tr><th style="color:#888;">PERIOD</th><th style="color:#888;">NUMBER</th><th style="color:#888;">RESULT</th></tr></thead>
+                <tbody id="hList"></tbody>
+            </table>
+            <div class="z-back" id="pb"><svg viewBox="0 0 24 24" width="25" stroke="#fff" stroke-width="3" fill="none"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg></div>
+        `;
+        document.body.appendChild(panel);
+
+        // ၃။ Logic
+        const PASS = "zwe114";
+        let currentMode = 'beta';
+
+        document.getElementById('zl').onclick = () => {
+            if(document.getElementById('zp').value === PASS) {
+                overlay.style.display = "none";
+                floatBtn.style.display = "flex";
+            } else { alert("Password မှားယွင်းနေပါသည်။"); }
+        };
+
+        document.getElementById('ztg').onclick = () => { window.open("https://t.me/ZweCKKHack114", "_blank"); };
+        floatBtn.onclick = () => { panel.style.display = "flex"; update(); };
+        document.getElementById('pb').onclick = () => { panel.style.display = "none"; };
+
+        ['m-alpha', 'm-beta', 'm-gamma'].forEach(id => {
+            document.getElementById(id).onclick = function() {
+                document.querySelectorAll('.m-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                currentMode = id.split('-')[1];
+                update();
+            };
+        });
+
+        async function update() {
+            try {
+                const r = await fetch("https://draw.ar-lottery01.com/TrxWinGo/TrxWinGo_1M/GetHistoryIssuePage.json?t=" + Date.now());
+                const d = await r.json();
+                const list = d.data.list;
+                const lastNum = parseInt(list[0].number);
+                const lastIssue = parseInt(list[0].issueNumber.slice(-3));
+
+                document.getElementById('pNum').innerText = (BigInt(list[0].issueNumber) + 1n).toString();
+                
+                let pred = "";
+                if (currentMode === 'alpha') pred = lastNum < 5 ? "BIG" : "SMALL";
+                else if (currentMode === 'beta') pred = lastIssue % 2 === 0 ? "BIG" : "SMALL";
+                else pred = (lastNum + lastIssue) % 2 === 0 ? "SMALL" : "BIG";
+
+                document.getElementById('pVal').innerText = pred;
+                document.getElementById('pVal').style.color = (pred === "BIG") ? "#ffcc00" : "#00f2ea";
+
+                let hHtml = "";
+                list.slice(0, 5).forEach(i => {
+                    const res = parseInt(i.number) >= 5 ? "BIG" : "SMALL";
+                    hHtml += `<tr><td>${i.issueNumber}</td><td style="font-weight:bold;">${i.number}</td><td><span class="badge ${res.toLowerCase()}">${res}</span></td></tr>`;
+                });
+                document.getElementById('hList').innerHTML = hHtml;
+            } catch(e) {}
+        }
+
+        setInterval(() => {
+            const s = new Date().getSeconds();
+            document.getElementById('pTime').innerText = "00:" + (60-s).toString().padStart(2,'0');
+            if(s === 1) update();
+        }, 1000);
+    })();
+    </script>
+</body>
+</html>
